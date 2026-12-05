@@ -8,7 +8,7 @@ JMComic 自动签到脚本的仓库。目标功能：
 
 ## 当前状态
 
-脚本本体尚未发布，仓库目前只有 LICENSE 与文档。整体结构会与同作者的 [Picacg-Sign-In](https://github.com/HarrySuta/Picacg-Sign-In)（登录 + 签到 + 邮件通知的完整方案）保持一致，jm 版本后续补上。
+脚本本体尚未发布，仓库当前仅包含 LICENSE 与文档。实现将参照 [Picacg-Sign-In](https://github.com/HarrySuta/Picacg-Sign-In)（登录、签到、邮件通知）的结构。
 
 ## 进度
 
