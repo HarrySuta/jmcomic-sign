@@ -1,6 +1,6 @@
 # jmcomic-sign
 
-JMComic 自动签到脚本的仓库。目标功能：
+JMComic 自动签到脚本，目标功能：
 
 - 定时执行（GitHub Actions cron 或本机计划任务）
 - 多账户批量签到
